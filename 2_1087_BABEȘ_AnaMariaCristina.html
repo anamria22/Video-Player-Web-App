@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Player Video</title>
+        <link rel="stylesheet" href="2_1087_BABEȘ_AnaMariaCristina.css">
+    </head>
+    <body>
+        <div id="player">
+            <video id="video" src="media/River flowing.mp4" width="720" height="405" preload="auto"></video>
+
+            <canvas id="canvas" width="720" height="405"></canvas>
+
+            <div id="playlist">
+                <ul>
+                    <li data-src="media/River flowing.mp4">
+                        River flowing
+                        <button class="move-up">↑</button>
+                        <button class="move-down">↓</button>
+                        <button class="delete">✖</button>
+                    </li>
+                    <li data-src="media/Bird chirping.mp4">
+                        Bird chirping
+                        <button class="move-up">↑</button>
+                        <button class="move-down">↓</button>
+                        <button class="delete">✖</button>
+                    </li>
+                    <li data-src="media/City riot.mp4">
+                        City riot
+                        <button class="move-up">↑</button>
+                        <button class="move-down">↓</button>
+                        <button class="delete">✖</button>
+                    </li>
+                    <li data-src="media/Man playing piano.mp4">
+                        Man playing piano
+                        <button class="move-up">↑</button>
+                        <button class="move-down">↓</button>
+                        <button class="delete">✖</button>
+                    </li>
+                </ul>
+            </div>
+
+            <input type="file" id="fileInput" accept="video/*">
+        </div>
+
+        <script src="2_1087_BABEȘ_AnaMariaCristina.js"></script>
+    </body>
+</html>
